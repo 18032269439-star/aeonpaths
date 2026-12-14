@@ -1,0 +1,36 @@
+# Paths of the Aeons - NeoForge mod metadata.
+# Placeholder values are expanded from gradle.properties at build time.
+
+modLoader="javafml" #mandatory
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}"
+
+# No public issue tracker exists for this mod; the field is intentionally left unset.
+#issueTrackerURL=""
+
+[[mods]] #mandatory
+modId="${mod_id}" #mandatory
+version="${mod_version}" #mandatory
+displayName="${mod_name}" #mandatory
+authors="${mod_authors}"
+description='''
+Paths of the Aeons （星穹命途）— 选择一条命途，与之共鸣，走向属于你的结局。
+
+锚定八大命途之一（丰饶、巡猎、毁灭、欢愉、虚无、记忆、智识、同谐），通过理念行为积累共鸣（0–1000，五大阶段），解锁 100 项权能；完成多环节升阶试炼晋升阶段，布下创造装置，以「预览—确认—分批执行」的方式干涉世界，甚至在极稀有的情况下获得星神的注视，成为命途令使。任何时刻只能锚定一条主命途：更换命途必须完成目标命途的理解与专属试炼，旧命途完整权能随之停用，只保留命途印记。
+
+Anchor one of the eight Paths — Abundance, The Hunt, Destruction, Elation, Nihility, Remembrance, Erudition, Harmony — and build resonance (0–1000 across five stages) through path-aligned deeds to unlock 100 abilities. Pass multi-step ascension trials to advance, place creation devices, reshape the world through previewed and confirmed interference, and — in the rarest of moments — earn an Aeon's gaze and become an Emanator. Only one Path may be anchored at a time: changing Paths requires understanding and trials, and the old Path's powers fall silent, leaving only its mark.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_dependency_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
