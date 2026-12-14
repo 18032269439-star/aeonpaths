@@ -19,8 +19,14 @@ Minecraft 1.21.1 NeoForge 模组。受《崩坏：星穹铁道》命途设定启
 
 ## 构建
 
-需要 JDK 21。仓库只含源码与文本资源；贴图（PNG）与 `gradle/wrapper/gradle-wrapper.jar`
-等二进制文件不在仓库内（上传通道限制），补齐后执行：
+需要 JDK 21。贴图（116 张 PNG）与 `gradle/wrapper/gradle-wrapper.jar` 因上传通道只收文本，
+以 base64 打包在 `assets-base64-*.json`（分卷） 里，构建前先还原：
+
+```
+python3 restore-assets.py
+```
+
+还原后执行：
 
 ```
 ./gradlew build
